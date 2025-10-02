@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Córdoba X - Productos, servicios, gastronomía, clasificados y espacio para emprendedores locales." />
+  <title>Córdoba X</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- LOGO -->
+      <a class="logo" href="index.html" aria-label="Córdoba X">
+        <img src="./assets/logocordobaxsinwww_transparente.png" alt="Córdoba X" />
+      </a>
+
+      <!-- Botón Hamburguesa  -->
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- NAV -->
+      <nav id="primary-nav" class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="./index.html" class="active" aria-current="page">Inicio</a></li>
+          <li><a href="./pages/servicios.html">Servicios</a></li>
+          <li><a href="./pages/productos.html">Productos</a></li>
+          <li><a href="./pages/gastronomia.html">Gastronomía</a></li>
+          <li><a href="./pages/clasificados.html">Clasificados</a></li>
+          <li><a href="./pages/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- ACCIONES -->
+      <div class="header-actions">
+        <a class="cta" href="tel:+5435156970413" aria-label="Llamar">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a class="cta wa" href="https://wa.me/543516970413" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main" id="main">
+    <!-- h1 accesible para SEO -->
+    <h1 class="visually-hidden">Córdoba X — Productos, servicios, gastronomía y clasificados</h1>
+
+    <!-- ===== CATEGORÍAS ===== -->
+    <section class="sec destacados">
+      <div class="container">
+        <h2 class="sec-title">CATEGORÍAS</h2>
+
+        <!-- Grid de 3 x 3 -->
+        <div class="cards-3">
+          <!-- Fila 1 -->
+          <a class="card box" href="./pages/servicios.html" aria-label="Servicios">
+            <img src="./assets/serviciosindex.png" alt="Servicios Córdoba X" loading="lazy">
+          </a>
+          <a class="card box" href="./pages/productos.html" aria-label="Productos">
+            <img src="./assets/productosindex.png" alt="Productos Córdoba X" loading="lazy">
+          </a>
+          <a class="card box" href="./pages/gastronomia.html" aria-label="Gastronomía">
+            <img src="./assets/gastronomiaindex.png" alt="Gastronomía Córdoba X" loading="lazy">
+          </a>
+
+          <!-- Fila 2 -->
+          <a class="card box" href="./pages/clasificados.html" aria-label="Clasificados">
+            <img src="./assets/clasificadosindex.png" alt="Clasificados Córdoba X" loading="lazy">
+          </a>
+          <a class="card box" href="./pages/contacto.html" aria-label="Contacto">
+            <img src="./assets/contactoindex.png" alt="Contacto Córdoba X" loading="lazy">
+          </a>
+
+          <!-- Fila 2, Columna 3: Promo contacto (span en grid) -->
+          <a href="./pages/contacto.html" class="promo-contacto" aria-label="Ir a Contacto">
+            <img src="./assets/puntoindependiente.png" alt="Contáctanos en Córdoba X" loading="lazy">
+          </a>
+
+          <!-- Fila 3, Columnas 1–2 Destacados -->
+          <div class="emprendedores panel">
+            <h3>DESTACADOS</h3>
+            <div class="thumbs">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="thumb" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INFO ===== -->
+    <section class="sec why-us">
+      <div class="container">
+        <h2 class="sec-title muted">Información</h2>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="icon circle" aria-hidden="true">👥</div>
+            <p>¡Red colaborativa de emprendedores!</p>
+          </div>
+          <div class="why-item">
+            <div class="icon circle" aria-hidden="true">🛡️</div>
+            <p>¡Todo en un solo lugar!</p>
+          </div>
+          <div class="why-item">
+            <div class="icon circle" aria-hidden="true">🤝</div>
+            <p>¡Acompañamiento constante!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA PUBLICAR LLEVA A CONTACTO LO MISMO===== -->
+    <section class="sec cta">
+      <div class="container">
+        <h2 class="sec-title">¿Querés publicar con nosotros?</h2>
+        <a class="btn" href="./pages/contacto.html">Hacé click acá</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Córdoba X</strong> es un producto de 
+        <span class="brand">puntoIndependiente</span> · Agencia de Marketing Digital
+      </p>
+      <p>© 2025 Todos los derechos reservados.</p>
+      <p>
+        <a href="tel:+5435156970413">📞 0351-6950412</a> · 
+        <a href="https://instagram.com/puntoindependiente" target="_blank" rel="noopener">📷 IG @puntoindependiente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS menú crea /js/nav.js ) -->
+  <script src="./js/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto - Córdoba X</title>
+  <meta name="description" content="Córdoba X - Contacto y consultas." />
+
+  <!-- Bootstrap CSS (para el carrusel) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+  <!-- Estilos del sitio -->
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== HEADER (idéntico al resto) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html" aria-label="Córdoba X">
+        <img src="../assets/logocordobaxsinwww_transparente.png" alt="Córdoba X" />
+      </a>
+
+      <!-- Botón hamburguesa con aria-controls correcto -->
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- NAV con id que matchea -->
+      <nav id="primary-nav" class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+          <li><a href="./productos.html">Productos</a></li>
+          <li><a href="./gastronomia.html">Gastronomía</a></li>
+          <li><a href="./clasificados.html">Clasificados</a></li>
+          <li><a href="./contacto.html" class="active" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="cta" href="tel:+5435156970413" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+        <a class="cta wa" href="https://wa.me/543516970413" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CARRUSEL ===== -->
+  <section id="carousel-contacto" class="mb-4">
+    <div id="contactCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#contactCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#contactCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#contactCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../assets/puntoindependiente.png" class="d-block w-100" alt="Imagen 1">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/puntoindependienteredes.png" class="d-block w-100" alt="Imagen 2">
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/puntoindependienteredes2.png" class="d-block w-100" alt="Imagen 3">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#contactCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#contactCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO ===== -->
+  <main class="container sec">
+    <h1 class="sec-title">Contacto</h1>
+    <p>Dejanos tu consulta y te respondemos a la brevedad.</p>
+
+    <form class="contacto-form" action="#" method="post" style="max-width:540px">
+      <label for="nombre">Nombre</label>
+      <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" class="form-control mb-3">
+
+      <label for="telefono">Teléfono</label>
+      <input id="telefono" name="telefono" type="tel" placeholder="Tu teléfono" class="form-control mb-3">
+
+      <label for="mail">Mail</label>
+      <input id="mail" name="mail" type="email" placeholder="tu@correo.com" class="form-control mb-3">
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje" class="form-control mb-3"></textarea>
+
+      <button type="submit" class="btn btn-outline-secondary px-4">Enviar</button>
+    </form>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Córdoba X</strong> es un producto de <span class="brand">puntoIndependiente</span> · Agencia de Marketing Digital</p>
+      <p>© 2025 Todos los derechos reservados.</p>
+      <p><a href="tel:+5435156970413">📞 0351-156970413</a> · <a href="https://instagram.com/puntoindependiente" target="_blank" rel="noopener">📷 IG @puntoindependiente</a></p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+  <!-- Menú hamburguesa -->
+  <script src="../js/nav.js"></script>
+</body>
+</html>

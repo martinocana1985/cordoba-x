@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gastronomía - Córdoba X</title>
+  <meta name="description" content="Córdoba X - Gastronomía, sabores y propuestas locales." />
+
+  <!-- CSS del sitio -->
+  <link rel="stylesheet" href="../css/style.css" />
+
+  <!-- Font Awesome (íconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- LOGO -->
+      <a class="logo" href="../index.html" aria-label="Córdoba X">
+        <img src="../assets/logocordobaxsinwww_transparente.png" alt="Córdoba X" />
+      </a>
+
+      <!-- Botón hamburguesa (mobile) -->
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- NAV -->
+      <nav id="primary-nav" class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./servicios.html">Servicios</a></li>
+          <li><a href="./productos.html">Productos</a></li>
+          <li><a href="./gastronomia.html" class="active" aria-current="page">Gastronomía</a></li>
+          <li><a href="./clasificados.html">Clasificados</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones -->
+      <div class="header-actions">
+        <a class="cta" href="tel:+5435156970413" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+        <a class="cta wa" href="https://wa.me/543516970413" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main" class="main">
+    <section class="sec productos">
+      <div class="container">
+        <h1 class="sec-title">Gastronomía</h1>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <div class="card product-card">
+            <img src="../assets/gastronomiahaka.png" alt="HAKA - Pizzas & Lomos - delivery y take away" />
+            <h3>HAKA - Pizzas & Lomos</h3>
+            <p>🛵 Delivery & Take Away · Cocinas prendidas de Lunes a Domingo<br>Gandhi 673, Córdoba (5003)<br>📱 3513588535</p>
+            <a href="#" class="btn btn-sm">Ver más</a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card product-card">
+            <img src="../assets/gastronomiahappy.png" alt="Happy Burgers y Lomos - hamburguesas y lomos" />
+            <h3>Happy Burgers y Lomos</h3>
+            <p>Restaurante de hamburguesas · El lado #happy de la burger 😊🍔<br>🛵 Delivery & Take-away · Av. Mahatma Gandhi 811<br>📱 351-16179637</p>
+            <a href="#" class="btn btn-sm">Ver más</a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card product-card">
+            <img src="../assets/gastronomiasrpollo.png" alt="Sr Pollo - Pollo a la leña" />
+            <h3>Pollo a la leña - Sr Pollo</h3>
+            <p>Pollo a la leña artesanal, jugoso y con aroma al fuego.<br>📱 351-3577396</p>
+            <a href="#" class="btn btn-sm">Ver más</a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="card product-card">
+            <img src="../assets/gastronomiasushiworld.png" alt="Sushi World Valle Escondido - sushi fresco" />
+            <h3>Sushi World Valle Escondido</h3>
+            <p>Rolls frescos, combos y sabores únicos en un ambiente moderno.<br>📍 Av. Soldado Ramón Cabrera 6950 – Valle Escondido<br>📞 351-5704444 · 📱 351-2320027</p>
+            <a href="#" class="btn btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Córdoba X</strong> es un producto de 
+        <span class="brand">puntoIndependiente</span> · Agencia de Marketing Digital
+      </p>
+      <p>© 2025 Todos los derechos reservados.</p>
+      <p>
+        <a href="tel:+5435156970413">📞 0351-156970413</a> · 
+        <a href="https://instagram.com/puntoindependiente" target="_blank" rel="noopener">📷 IG @puntoindependiente</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS del menú hamburguesa (siempre al final del body) -->
+  <script src="../js/nav.js"></script>
+</body>
+</html>
