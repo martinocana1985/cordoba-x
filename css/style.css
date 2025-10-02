@@ -288,3 +288,21 @@ input:focus{ outline:2px solid #b9c6cb; }
 .categorias img,
 .category-grid img,
 .cat-card img{ max-width:100%; width:100%; height:auto; display:block; }
+/* Intro */
+.intro {
+  padding: 40px 20px;
+}
+
+.intro-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: var(--ink); /* usa tu variable de color principal */
+}
+
+.intro p {
+  text-align: justify;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
